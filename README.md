@@ -137,3 +137,65 @@ Important Notes
 - Verify the phone number before making a purchase.
 - Check the amount before confirming.
 - Keep your transaction receipt.
+12. Security and Safety Tips
+
+To protect your EasyPay account and financial information, follow these safety guidelines:
+
+1. Create a strong and unique password.
+2. Never share your password with anyone.
+3. Do not disclose your transaction PIN or verification codes.
+4. Always verify recipient details before transferring money.
+5. Avoid using public Wi-Fi when performing financial transactions.
+6. Keep your EasyPay application updated.
+7. Log out when using a shared device.
+8. Contact customer support if you notice suspicious activity.
+
+Important: Protecting your account information helps reduce the risk of unauthorized access and financial loss.
+11. Frequently Asked Questions
+
+1. What is EasyPay?
+
+EasyPay is a mobile banking application that provides financial and payment services.
+
+2. Can I transfer money using EasyPay?
+
+Yes. EasyPay supports money transfers within Nigeria.
+
+3. Can I purchase airtime and data?
+
+Yes. Users can purchase airtime and mobile data.
+
+4. Can I pay electricity bills?
+
+Yes. EasyPay provides electricity bill payment services.
+
+5. What should I do if a transaction fails?
+
+Check your transaction history and contact customer support if the problem is not resolved.
+10. Troubleshooting Common Problems
+
+1. Unable to Log In
+
+- Check that your phone number is correct.
+- Confirm that your password is correct.
+- Check your internet connection.
+- Use the password recovery option if necessary.
+
+2. Failed Money Transfer
+
+- Check your account balance.
+- Verify the recipient's account details.
+- Check your transaction history.
+- Contact customer support if the problem continues.
+
+3. Failed Airtime or Data Purchase
+
+- Verify the recipient's phone number.
+- Check your account balance.
+- Review your transaction history.
+
+4. Application Not Opening
+
+- Check your internet connection.
+- Restart your device.
+- Check whether an application update is available.
